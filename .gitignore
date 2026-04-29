@@ -1,9 +1,81 @@
-/vendor/
-.env
-.env.*
+# ===========================
+# PHP Specific
+# ===========================
 *.log
+*.cache
+*.tmp
+*.swp
+*.bak
+*.swo
+*.pid
+
+# ===========================
+# Composer
+# ===========================
+/vendor/
+composer.phar
+composer.lock
+
+# ===========================
+# Environment & Config Files
+# (Sensitive data — DB passwords, API keys)
+# ===========================
+.env
+.env.local
+.env.*.local
+config/database.local.php
+config/secrets.php
+
+# ===========================
+# IDE & Editor Files
+# ===========================
 .idea/
 .vscode/
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.buildpath
+nbproject/
+
+# ===========================
+# Operating System Files
+# ===========================
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
-config/database.local.php
+desktop.ini
+
+# ===========================
+# Server / Build Output
+# ===========================
+/build/
+/dist/
+/cache/
+/logs/
+/tmp/
+
+# ===========================
+# Database Backups
+# ===========================
+*.sql.bak
+*.sqlite
+*.db
+
+# ===========================
+# Uploads (User Generated Content)
+# ===========================
+/uploads/*
+!/uploads/.gitkeep
+
+# ===========================
+# Node / NPM (lo by 2dlt frontend)
+# ===========================
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
