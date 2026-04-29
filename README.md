@@ -194,7 +194,7 @@ This project is licensed under the **MIT License** — free to use for learning 
 ## 👨‍💻 Author
 
 - GitHub: [@mohamedEmadDev25](https://github.com/mohamedEmadDev25)
-- Email: your-email@example.com
+- Email: mohamed.emad.dev25@gmail.com
 
 ---
 
